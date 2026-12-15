@@ -596,8 +596,13 @@ Contributions are welcome!
 4. Push the branch: `git push origin feature/amazing-feature`
 5. Open a Pull Request — and let the AI reviewer take the first look. 😉
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and PR guidelines, and [SECURITY.md](SECURITY.md) for reporting security vulnerabilities.
+
 ---
 
+## 📄 License
+
+Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for the full license text.
 
 ---
 

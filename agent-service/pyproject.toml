@@ -1,7 +1,7 @@
 [project]
 name = "agent-service"
 version = "0.1.0"
-description = "Add your description here"
+description = "Multi-agent FastAPI code review service powered by LangGraph and Google Gemini"
 authors = [
     { name = "Tushar260603", email = "143540010+Tushar260603@users.noreply.github.com" }
 ]
